@@ -6,7 +6,7 @@ This is still being developed and this page will continue to be updated until re
 
 **Improved Features:**
 * [Login / Logout](https://github.com/PiggahBroStudios/MapGame/issues/5)
-* [Security with passwords, game data, etc.](https://github.com/PiggahBroStudios/MapGame/issues/4)
+* [Cleaned messy/unneeded code and improved security with passwords, game data, etc.](https://github.com/PiggahBroStudios/MapGame/issues/4)
 
 **Added Features:**
 * [Chat log (with socket.io)](https://github.com/PiggahBroStudios/MapGame/issues/2)
